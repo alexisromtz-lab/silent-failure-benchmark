@@ -74,10 +74,66 @@ def test_resumen_suma_lo_que_la_tabla_publica():
             },
         ]
     }
-    agregado = dataset.resumen(doc)["i 1"]
+    agregado = dataset.resumen(doc)["i 1 · medicion"]
     assert agregado["medidos"] == 5
     assert agregado["hallazgos"] == 3
     assert agregado["rc"] == {1: 1, 0: 1}
+
+
+def test_resumen_no_suma_poblaciones_que_nunca_coexisten():
+    """Censo y denominador cuentan universos distintos: sumarlos fabrica un denominador."""
+    doc = {
+        "filas": [
+            {
+                "sujeto": "paquete",
+                "instrumento": "i",
+                "version": "1",
+                "tipo": "medicion",
+                "universo": {"medidos": 1176, "omitidos": {}},
+                "hallazgos": {"X": 1},
+                "rc": 0,
+            },
+            {
+                "sujeto": "arbol",
+                "instrumento": "i",
+                "version": "1",
+                "tipo": "denominador",
+                "universo": {"fuentes": 4922, "medidos": 376, "omitidos": 4540, "fallas": 6},
+                "hallazgos": None,
+                "rc": None,
+            },
+        ]
+    }
+    agregados = dataset.resumen(doc)
+    assert agregados["i 1 · medicion"]["medidos"] == 1176
+    assert agregados["i 1 · denominador"]["medidos"] == 376
+    assert agregados["i 1 · denominador"]["omitidos"] == 4540
+    for nombre, fila in agregados.items():
+        if "denominador" in nombre:
+            fila = dict(fila)
+            assert fila["medidos"] + fila["omitidos"] + fila["fallas"] == 4922
+
+
+def test_resumen_no_publica_cero_cuando_no_hay_desglose_de_omitidos():
+    """`omitidos: {}` no declara omision medida: es NO_MEDIDO, nunca un 0 sano."""
+    doc = {
+        "filas": [
+            {
+                "sujeto": "a",
+                "instrumento": "i",
+                "version": "1",
+                "tipo": "medicion",
+                "universo": {"medidos": 10, "omitidos": {}},
+                "hallazgos": {"X": 0},
+                "rc": 0,
+            }
+        ]
+    }
+    assert dataset.resumen(doc)["i 1 · medicion"]["omitidos"] is None
+    doc["filas"][0]["universo"]["omitidos"] = 0
+    assert dataset.resumen(doc)["i 1 · medicion"]["omitidos"] is None
+    doc["filas"][0]["universo"]["omitidos"] = {"generado": 3}
+    assert dataset.resumen(doc)["i 1 · medicion"]["omitidos"] == 3
 
 
 def test_denominador_debe_cerrar_con_el_arbol():

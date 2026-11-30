@@ -71,14 +71,14 @@ def main(argv=None):
     print("DATASET %s filas=%d instrumentos=%d" % (doc.get("schema", "?"), len(filas), len(agregados)), file=destino)
     for clave in sorted(agregados):
         fila = agregados[clave]
-        traga = (fila["omitidos"] + fila["fallas"]) / fila["medidos"] if fila["medidos"] else 0.0
+        omitidos = "NO_MEDIDO" if fila["omitidos"] is None else str(fila["omitidos"])
         print(
-            "  %-24s filas=%-3d medidos=%-6d omitidos=%-6d fallas=%-3d hallazgos=%-4d rc=%s"
+            "  %-32s filas=%-3d medidos=%-6d omitidos=%-9s fallas=%-3d hallazgos=%-4d rc=%s"
             % (
                 clave,
                 fila["filas"],
                 fila["medidos"],
-                fila["omitidos"],
+                omitidos,
                 fila["fallas"],
                 fila["hallazgos"],
                 dict(sorted(fila["rc"].items())),

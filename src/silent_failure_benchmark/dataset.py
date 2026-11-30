@@ -85,6 +85,14 @@ def total_omitidos(universo):
     return omitidos if _entero(omitidos) else 0
 
 
+def _omitidos_declarados(universo):
+    """Un `omitidos` vacio (`{}`, 0 o ausente) no declara desglose: no es un cero medido."""
+    omitidos = universo.get("omitidos")
+    if isinstance(omitidos, dict):
+        return any(_entero(v) for v in omitidos.values())
+    return _entero(omitidos) and omitidos > 0
+
+
 def _validar_medicion(nombre, fila, universo):
     hallazgos = []
     if not _entero(universo.get("medidos")):
@@ -295,18 +303,23 @@ def cargar(ruta=None):
 
 
 def resumen(doc):
-    """Agregados publicables: por instrumento y por tipo."""
+    """Agregados publicables, por instrumento Y por tipo.
+
+    El tipo separa poblaciones que nunca coexisten: el censo cuenta archivos por paquete y el
+    denominador cuenta archivos por arbol. Sumarlas fabrica un denominador que nadie midio.
+    """
     filas = doc.get("filas", [])
     por_instrumento = {}
     for fila in filas:
-        clave = "%s %s" % (fila.get("instrumento"), fila.get("version"))
+        clave = "%s %s · %s" % (fila.get("instrumento"), fila.get("version"), fila.get("tipo"))
         acumulado = por_instrumento.setdefault(
-            clave, {"filas": 0, "medidos": 0, "omitidos": 0, "fallas": 0, "fuentes": 0, "hallazgos": 0, "rc": {}}
+            clave, {"filas": 0, "medidos": 0, "omitidos": None, "fallas": 0, "fuentes": 0, "hallazgos": 0, "rc": {}}
         )
         universo = fila.get("universo", {})
         acumulado["filas"] += 1
         acumulado["medidos"] += int(universo.get("medidos", 0) or 0)
-        acumulado["omitidos"] += total_omitidos(universo)
+        if _omitidos_declarados(universo):
+            acumulado["omitidos"] = (acumulado["omitidos"] or 0) + total_omitidos(universo)
         acumulado["fallas"] += int(universo.get("fallas", 0) or 0)
         acumulado["fuentes"] += int(universo.get("fuentes", 0) or 0)
         conteos = fila.get("hallazgos")
