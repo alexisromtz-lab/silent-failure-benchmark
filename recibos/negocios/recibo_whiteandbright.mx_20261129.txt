@@ -1,0 +1,23 @@
+SUPERFICIE https://www.whiteandbright.mx/ rc=2 (DENOMINADOR_VACIO: FALLO_DNS — el nombre no resuelve)
+DENOMINADOR paginas_medidas=0 paginas_omitidas={'FALLO_DNS': 1} enlaces_accion=0 enlaces_medidos=0 enlaces_directos=0 formularios=0 enlaces_omitidos={} ofertas_medidas=0 ofertas_gratuitas=0 ofertas_no_verificables=0 vitrina_campos=0
+FUGA_EMBUDO defectos=0
+DERIVA_OFERTA defectos=0
+VITRINA_INCOMPLETA defectos=0
+## Recibo — web-surface-audit https://www.whiteandbright.mx/
+
+- repro: `uvx --from git+https://github.com/alexisromtz-lab/web-surface-audit@v0.1.3 web-surface-audit https://www.whiteandbright.mx/ --profundidad 1`
+- medido_en: 2026-11-30T04:58:35+00:00
+- rc: 2 (DENOMINADOR_VACIO: FALLO_DNS — el nombre no resuelve)
+- paginas: 0 medidas · omitidas {'FALLO_DNS': 1}
+- enlaces de accion: 0 distintos · 0 medidos · 0 directos sin peticion · 0 formularios POST · omitidos {}
+- ofertas: 0 medidas · 0 a precio cero · 0 no verificables en HTML
+- vitrina: 0 campos medidos
+
+| clase | defectos |
+|---|---|
+| FUGA_EMBUDO | 0 |
+| DERIVA_OFERTA | 0 |
+| VITRINA_INCOMPLETA | 0 |
+
+precio: NO_COTIZADO
+

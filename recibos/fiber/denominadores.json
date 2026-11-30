@@ -1,0 +1,25 @@
+{
+  "schema": "denominadores/1",
+  "fuente": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L73-L79",
+  "nota": "Transcrito de la tabla del oráculo; `traga` se recalcula desde el universo, así que frontera-runner publica 95,8 % donde el oráculo redondeó a 96,0 %. `find` = medidos + omitidos + fallas en las tres filas; no hay resto. Un solo denominador por checkout.",
+  "filas": [
+    {
+      "sujeto": "fiber-ast-lint (checkout)",
+      "universo": {"fuentes": 536, "medidos": 60, "omitidos": 476, "fallas": 0},
+      "segmento": {"venv": 466, "build": 10},
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L75"
+    },
+    {
+      "sujeto": "free-claude-code (checkout)",
+      "universo": {"fuentes": 3890, "medidos": 295, "omitidos": 3589, "fallas": 6},
+      "segmento": {"venv": 3589, "no_compila": 6},
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L76"
+    },
+    {
+      "sujeto": "frontera-runner (checkout)",
+      "universo": {"fuentes": 496, "medidos": 21, "omitidos": 475, "fallas": 0},
+      "segmento": {"venv": 466, "build": 9},
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L77"
+    }
+  ]
+}

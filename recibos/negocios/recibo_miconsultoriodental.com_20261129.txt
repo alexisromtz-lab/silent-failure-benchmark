@@ -1,0 +1,71 @@
+SUPERFICIE https://miconsultoriodental.com rc=1 (23 defectos medidos)
+DENOMINADOR paginas_medidas=4 paginas_omitidas={} enlaces_accion=12 enlaces_medidos=10 enlaces_directos=0 formularios=0 enlaces_omitidos={'FORMULARIO_SIN_ACCION': 2} ofertas_medidas=0 ofertas_gratuitas=0 ofertas_no_verificables=0 vitrina_campos=20
+FUGA_EMBUDO defectos=6
+DERIVA_OFERTA defectos=1
+VITRINA_INCOMPLETA defectos=16
+  VITRINA_INCOMPLETA:FALTA_DESCRIPTION https://miconsultoriodental.com meta[name=description] — description ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://miconsultoriodental.com meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://miconsultoriodental.com meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://miconsultoriodental.com link[rel=canonical] — canonical ausente o vacío
+  DERIVA_OFERTA:SIN_DATOS_ESTRUCTURADOS https://miconsultoriodental.com script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+  VITRINA_INCOMPLETA:FALTA_DESCRIPTION https://miconsultoriodental.com/login meta[name=description] — description ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://miconsultoriodental.com/login meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://miconsultoriodental.com/login meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://miconsultoriodental.com/login link[rel=canonical] — canonical ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_DESCRIPTION https://miconsultoriodental.com/contacto meta[name=description] — description ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://miconsultoriodental.com/contacto meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://miconsultoriodental.com/contacto meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://miconsultoriodental.com/contacto link[rel=canonical] — canonical ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_DESCRIPTION https://miconsultoriodental.com/registro meta[name=description] — description ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://miconsultoriodental.com/registro meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://miconsultoriodental.com/registro meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://miconsultoriodental.com/registro link[rel=canonical] — canonical ausente o vacío
+  FUGA_EMBUDO:ENLACE_INERTE https://miconsultoriodental.com a[href=#] — el control no lleva a ninguna parte
+  FUGA_EMBUDO:ENLACE_INERTE https://miconsultoriodental.com a[href=javascript:void(0);] — el control no lleva a ninguna parte
+  FUGA_EMBUDO:ANCLA_SIN_DESTINO https://miconsultoriodental.com a[href=#registro] — el control no lleva a ninguna parte
+  FUGA_EMBUDO:ANCLA_SIN_DESTINO https://miconsultoriodental.com a[href=#suscripcion] — el control no lleva a ninguna parte
+  FUGA_EMBUDO:ENLACE_INERTE https://miconsultoriodental.com a[href=javascript:void(0);] — el control no lleva a ninguna parte
+  FUGA_EMBUDO:ENLACE_INERTE https://miconsultoriodental.com/registro a[href=#] — el control no lleva a ninguna parte
+## Recibo — web-surface-audit https://miconsultoriodental.com
+
+- repro: `uvx --from git+https://github.com/alexisromtz-lab/web-surface-audit@v0.1.3 web-surface-audit https://miconsultoriodental.com --profundidad 1`
+- medido_en: 2026-11-30T04:58:08+00:00
+- rc: 1 (23 defectos medidos)
+- paginas: 4 medidas · omitidas {}
+- enlaces de accion: 12 distintos · 10 medidos · 0 directos sin peticion · 0 formularios POST · omitidos {'FORMULARIO_SIN_ACCION': 2}
+- ofertas: 0 medidas · 0 a precio cero · 0 no verificables en HTML
+- vitrina: 20 campos medidos
+
+| clase | defectos |
+|---|---|
+| FUGA_EMBUDO | 6 |
+| DERIVA_OFERTA | 1 |
+| VITRINA_INCOMPLETA | 16 |
+
+Defectos medidos:
+- `FALTA_DESCRIPTION` https://miconsultoriodental.com meta[name=description] — description ausente o vacío
+- `FALTA_OG_TITLE` https://miconsultoriodental.com meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://miconsultoriodental.com meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://miconsultoriodental.com link[rel=canonical] — canonical ausente o vacío
+- `SIN_DATOS_ESTRUCTURADOS` https://miconsultoriodental.com script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+- `FALTA_DESCRIPTION` https://miconsultoriodental.com/login meta[name=description] — description ausente o vacío
+- `FALTA_OG_TITLE` https://miconsultoriodental.com/login meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://miconsultoriodental.com/login meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://miconsultoriodental.com/login link[rel=canonical] — canonical ausente o vacío
+- `FALTA_DESCRIPTION` https://miconsultoriodental.com/contacto meta[name=description] — description ausente o vacío
+- `FALTA_OG_TITLE` https://miconsultoriodental.com/contacto meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://miconsultoriodental.com/contacto meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://miconsultoriodental.com/contacto link[rel=canonical] — canonical ausente o vacío
+- `FALTA_DESCRIPTION` https://miconsultoriodental.com/registro meta[name=description] — description ausente o vacío
+- `FALTA_OG_TITLE` https://miconsultoriodental.com/registro meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://miconsultoriodental.com/registro meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://miconsultoriodental.com/registro link[rel=canonical] — canonical ausente o vacío
+- `ENLACE_INERTE` https://miconsultoriodental.com a[href=#] — el control no lleva a ninguna parte
+- `ENLACE_INERTE` https://miconsultoriodental.com a[href=javascript:void(0);] — el control no lleva a ninguna parte
+- `ANCLA_SIN_DESTINO` https://miconsultoriodental.com a[href=#registro] — el control no lleva a ninguna parte
+- `ANCLA_SIN_DESTINO` https://miconsultoriodental.com a[href=#suscripcion] — el control no lleva a ninguna parte
+- `ENLACE_INERTE` https://miconsultoriodental.com a[href=javascript:void(0);] — el control no lleva a ninguna parte
+- `ENLACE_INERTE` https://miconsultoriodental.com/registro a[href=#] — el control no lleva a ninguna parte
+
+precio: NO_COTIZADO
+

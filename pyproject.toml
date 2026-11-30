@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silent-failure-benchmark"
+description = "Denominator-first benchmark of silent failures across public code corpora and live web surfaces"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Platino Labs" }]
+keywords = ["benchmark", "static-analysis", "denominator", "silent-failure", "reproducibility"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dynamic = ["version"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/alexisromtz-lab/silent-failure-benchmark"
+
+[project.scripts]
+silent-failure-benchmark = "silent_failure_benchmark.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "silent_failure_benchmark.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+silent_failure_benchmark = ["data/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tools"]
+testpaths = ["tests"]
+

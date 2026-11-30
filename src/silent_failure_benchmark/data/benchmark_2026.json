@@ -1,0 +1,870 @@
+{
+  "schema": "benchmark/1",
+  "titulo": "Silent failures in the wild: mediciones reproducibles de la flota Platino Labs",
+  "generado_por": "tools/construir_dataset.py",
+  "nota": "Cada fila cita el recibo del que sale. `hallazgos` es lo que el instrumento publico; `adjudicacion` es lo que el firmante juzga, con causa. Sin adjudicacion, la fila se publica tal como el recibo la dejo.",
+  "filas": [
+    {
+      "sujeto": "fiber-ast-lint (checkout)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "denominador",
+      "universo": {
+        "fuentes": 536,
+        "medidos": 60,
+        "omitidos": 476,
+        "fallas": 0
+      },
+      "traga": 0.8881,
+      "hallazgos": null,
+      "rc": null,
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L75"
+    },
+    {
+      "sujeto": "free-claude-code (checkout)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "denominador",
+      "universo": {
+        "fuentes": 3890,
+        "medidos": 295,
+        "omitidos": 3589,
+        "fallas": 6
+      },
+      "traga": 0.9226,
+      "hallazgos": null,
+      "rc": null,
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L76"
+    },
+    {
+      "sujeto": "frontera-runner (checkout)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "denominador",
+      "universo": {
+        "fuentes": 496,
+        "medidos": 21,
+        "omitidos": 475,
+        "fallas": 0
+      },
+      "traga": 0.9577,
+      "hallazgos": null,
+      "rc": null,
+      "recibo": "alexisromtz-lab/fiber-ast-lint@v0.7.0:evidencia/oraculo_fiber_20261129.md#L77"
+    },
+    {
+      "sujeto": "astroid 4.3.4 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 97,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 5,
+        "CANDIDATO_DESCARTADO": 5
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[2]"
+    },
+    {
+      "sujeto": "black 26.10.1 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 42,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 2,
+        "CANDIDATO_DESCARTADO": 2
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[12]"
+    },
+    {
+      "sujeto": "dill 0.4.1 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 46,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 0,
+        "CANDIDATO_DESCARTADO": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[3]"
+    },
+    {
+      "sujeto": "flake8 7.5.0 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 33,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 1,
+        "CANDIDATO_DESCARTADO": 0
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[11]"
+    },
+    {
+      "sujeto": "isort 9.0.2 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 45,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 0,
+        "CANDIDATO_DESCARTADO": 4
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[4]"
+    },
+    {
+      "sujeto": "jsonschema 4.26.0 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 37,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 0,
+        "CANDIDATO_DESCARTADO": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[9]"
+    },
+    {
+      "sujeto": "mypy 2.4.1 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 336,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 24,
+        "CANDIDATO_DESCARTADO": 20
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[7]"
+    },
+    {
+      "sujeto": "mypy 2.4.1 (scope mypy)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 195,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 16,
+        "CANDIDATO_DESCARTADO": 13
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[0]"
+    },
+    {
+      "sujeto": "platformdirs 4.14.8 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 15,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 0,
+        "CANDIDATO_DESCARTADO": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[5]",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "el censo no certifica ausencia con 15 archivos y 0 candidatos (certifica=false, rc_certificado=2): RC 0 aqui no es una certificacion",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "pydantic 2.14.4 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 106,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 10,
+        "CANDIDATO_DESCARTADO": 8
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[8]"
+    },
+    {
+      "sujeto": "pyflakes 4.1.0 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 23,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 0,
+        "CANDIDATO_DESCARTADO": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[10]",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "el censo no certifica ausencia con 23 archivos y 0 candidatos (certifica=false, rc_certificado=2): RC 0 aqui no es una certificacion",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "pylint 4.1.4 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 189,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 2,
+        "CANDIDATO_DESCARTADO": 2
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[1]"
+    },
+    {
+      "sujeto": "tomlkit 0.15.3 (scope .)",
+      "instrumento": "fiber-ast-lint",
+      "version": "0.7.0",
+      "commit": "a3faa4ee0d88f8498f0b015fc8085f0ebd659977",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 12,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "SELECCION_COLUMNA_BUCLE": 1,
+        "CANDIDATO_DESCARTADO": 1
+      },
+      "rc": 1,
+      "recibo": "recibos/fiber/censo_20261129.json#rows[6]"
+    },
+    {
+      "sujeto": "http://www.dentaclear.com",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_dentaclear.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig en la misma corrida en que el control dentalia.com resolvio",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://280dentalstudio.com",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 4,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 12
+      },
+      "rc": 1,
+      "recibo": "recibos/propios/recibo_280dentalstudio_com_20261129.txt"
+    },
+    {
+      "sujeto": "https://arquitectocuantico.com",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 4,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 4
+      },
+      "rc": 1,
+      "recibo": "recibos/propios/recibo_arquitectocuantico_com_20261129.txt"
+    },
+    {
+      "sujeto": "https://barzzeloneta.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_barzzeloneta.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig y con getaddrinfo en aparato distinto, con control vivo en la misma corrida",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://beauty-lab.mx/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 3,
+        "omitidos": {
+          "NO_ENCONTRADO": 2
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 15,
+        "DERIVA_OFERTA": 2,
+        "VITRINA_INCOMPLETA": 1
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_beauty-lab.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "SUJETO_NO_ES_EL_DECLARADO: OSM lo declara shop=beauty y el host sirve una granja SEO de apuestas (/slot88/, precio JSON-LD en rupias); los 18 defectos no son del sujeto declarado",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://bisuza.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_bisuza.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig y con getaddrinfo en aparato distinto, con control vivo en la misma corrida",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://dentallive.com.mx",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {
+          "BLOQUEADO_WAF": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 3
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_dentallive.com.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "MEDIDO",
+        "causa": "3 defectos de vitrina reales; 1 pagina omitida por BLOQUEADO_WAF, asi que el denominador es 1 de 2",
+        "hallazgos_adjudicados": {
+          "FUGA_EMBUDO": 0,
+          "DERIVA_OFERTA": 0,
+          "VITRINA_INCOMPLETA": 3
+        }
+      }
+    },
+    {
+      "sujeto": "https://disaza.mx/cgi-sys/suspendedpage.cgi",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 4
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_disaza.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "HOSTING_SUSPENDIDO: cPanel responde su pagina de suspension; los 4 defectos son de esa pagina, no del negocio",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://docs.litestar.dev/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 4
+      },
+      "rc": 1,
+      "recibo": "recibos/externos/recibo_docs_litestar_dev_20261129.txt"
+    },
+    {
+      "sujeto": "https://miconsultoriodental.com",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 4,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 6,
+        "DERIVA_OFERTA": 1,
+        "VITRINA_INCOMPLETA": 16
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_miconsultoriodental.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "MEDIDO",
+        "causa": "19 reales (16 vitrina + 1 deriva + 2 anclas #registro/#suscripcion); las 2 anclas son MEDIDO_POR_INSTRUMENTO y no confirmadas: el sujeto cierra la conexion a todo cliente que no sea navegador y el falsificador independiente no llega. 4 a[href=#] y javascript:void(0) quedan NO_MEDIDO",
+        "hallazgos_adjudicados": {
+          "FUGA_EMBUDO": 2,
+          "DERIVA_OFERTA": 1,
+          "VITRINA_INCOMPLETA": 16
+        }
+      }
+    },
+    {
+      "sujeto": "https://rochachavezgroup.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 5,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 21,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 17
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_rochachavezgroup.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "MEDIDO",
+        "causa": "17 defectos de vitrina reales (5 description + 5 og:image + 5 og:title + 2 parametros); los 21 de FUGA_EMBUDO son a[href=#] sin destino en HTML y quedan NO_MEDIDO sin JS",
+        "hallazgos_adjudicados": {
+          "FUGA_EMBUDO": 0,
+          "DERIVA_OFERTA": 0,
+          "VITRINA_INCOMPLETA": 17
+        }
+      }
+    },
+    {
+      "sujeto": "https://sqlmodel.tiangolo.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 2
+      },
+      "rc": 1,
+      "recibo": "recibos/externos/recibo_sqlmodel_tiangolo_com_20261129.txt"
+    },
+    {
+      "sujeto": "https://strawberry.rocks",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/externos/recibo_strawberry_rocks_20261129.txt"
+    },
+    {
+      "sujeto": "https://studiocity.app",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 4,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 2,
+        "VITRINA_INCOMPLETA": 10
+      },
+      "rc": 1,
+      "recibo": "recibos/propios/recibo_studiocity_app_20261129.txt"
+    },
+    {
+      "sujeto": "https://tiendasplatino.com.mx/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 4,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 1,
+        "DERIVA_OFERTA": 4,
+        "VITRINA_INCOMPLETA": 1
+      },
+      "rc": 1,
+      "recibo": "recibos/propios/recibo_www_tiendasplatino_com_mx_20261129.txt"
+    },
+    {
+      "sujeto": "https://todoparapies.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_todoparapies.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig y con getaddrinfo en aparato distinto, con control vivo en la misma corrida",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://visage.mx/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "NO_ENCONTRADO": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_visage.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "HTTP_404: el nodo de OSM declara web y el host no sirve documento; lo que no existe no se audita",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://www.dentalia.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 5,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 21,
+        "DERIVA_OFERTA": 5,
+        "VITRINA_INCOMPLETA": 6
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_dentalia.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "MEDIDO",
+        "causa": "de 32 publicados, 10 son falso rojo (tel: reales que disparan el placeholder ':8000' de PLACEHOLDERS) y 11 son a[href=#] que no se pueden verificar sin JS; quedan 11 reales (5 deriva + 6 vitrina)",
+        "hallazgos_adjudicados": {
+          "FUGA_EMBUDO": 0,
+          "DERIVA_OFERTA": 5,
+          "VITRINA_INCOMPLETA": 6
+        }
+      }
+    },
+    {
+      "sujeto": "https://www.diente-sano.com",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_diente-sano.com_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig y con getaddrinfo en aparato distinto, con control vivo en la misma corrida",
+        "hallazgos_adjudicados": {}
+      }
+    },
+    {
+      "sujeto": "https://www.encode.io/databases/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 3
+      },
+      "rc": 1,
+      "recibo": "recibos/externos/recibo_www_encode_io_databases_20261129.txt"
+    },
+    {
+      "sujeto": "https://www.kinestesia.mx/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 2,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 1,
+        "VITRINA_INCOMPLETA": 3
+      },
+      "rc": 1,
+      "recibo": "recibos/propios/recibo_kinestesia_mx_20261129.txt"
+    },
+    {
+      "sujeto": "https://www.ortolaser.com/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 4
+      },
+      "rc": 1,
+      "recibo": "recibos/negocios/recibo_ortolaser.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "MEDIDO",
+        "causa": "4 defectos de vitrina reales; el embudo queda NO_MEDIDO porque el sitio no publica un solo enlace de accion (0 de 0)",
+        "hallazgos_adjudicados": {
+          "FUGA_EMBUDO": 0,
+          "DERIVA_OFERTA": 0,
+          "VITRINA_INCOMPLETA": 4
+        }
+      }
+    },
+    {
+      "sujeto": "https://www.prefect.io/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 1,
+        "omitidos": {}
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 0,
+      "recibo": "recibos/externos/recibo_prefect_io_20261129.txt"
+    },
+    {
+      "sujeto": "https://www.whiteandbright.mx/",
+      "instrumento": "web-surface-audit",
+      "version": "0.1.3",
+      "commit": "2327a4fd6e3892f62745fecff62daf026a3a722a",
+      "fecha": "2026-11-29",
+      "tipo": "medicion",
+      "universo": {
+        "medidos": 0,
+        "omitidos": {
+          "FALLO_DNS": 1
+        }
+      },
+      "hallazgos": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      },
+      "rc": 2,
+      "recibo": "recibos/negocios/recibo_whiteandbright.mx_20261129.txt",
+      "adjudicacion": {
+        "veredicto": "NO_MEDIDO",
+        "causa": "NO_RESUELVE: NXDOMAIN confirmado con dig en la misma corrida en que el control dentalia.com resolvio",
+        "hallazgos_adjudicados": {}
+      }
+    }
+  ]
+}

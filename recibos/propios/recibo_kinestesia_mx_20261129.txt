@@ -1,0 +1,33 @@
+SUPERFICIE https://www.kinestesia.mx/ rc=1 (4 defectos medidos)
+DENOMINADOR paginas_medidas=2 paginas_omitidas={} enlaces_accion=7 enlaces_medidos=6 enlaces_directos=0 formularios=1 enlaces_omitidos={'FORMULARIO_SIN_ACCION': 1} ofertas_medidas=0 ofertas_gratuitas=0 ofertas_no_verificables=0 vitrina_campos=10
+FUGA_EMBUDO defectos=0
+DERIVA_OFERTA defectos=1
+VITRINA_INCOMPLETA defectos=3
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://www.kinestesia.mx/Cursoverano/ meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://www.kinestesia.mx/Cursoverano/ meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://www.kinestesia.mx/Cursoverano/ link[rel=canonical] — canonical ausente o vacío
+  DERIVA_OFERTA:SIN_DATOS_ESTRUCTURADOS https://www.kinestesia.mx/Cursoverano/ script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+## Recibo — web-surface-audit https://kinestesia.mx
+
+- repro: `uvx --from git+https://github.com/alexisromtz-lab/web-surface-audit@v0.1.3 web-surface-audit https://kinestesia.mx --profundidad 1`
+- medido_en: 2026-11-30T04:23:49+00:00
+- rc: 1 (4 defectos medidos)
+- paginas: 2 medidas · omitidas {}
+- enlaces de accion: 7 distintos · 6 medidos · 0 directos sin peticion · 1 formularios POST · omitidos {'FORMULARIO_SIN_ACCION': 1}
+- ofertas: 0 medidas · 0 a precio cero · 0 no verificables en HTML
+- vitrina: 10 campos medidos
+
+| clase | defectos |
+|---|---|
+| FUGA_EMBUDO | 0 |
+| DERIVA_OFERTA | 1 |
+| VITRINA_INCOMPLETA | 3 |
+
+Defectos medidos:
+- `FALTA_OG_TITLE` https://www.kinestesia.mx/Cursoverano/ meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://www.kinestesia.mx/Cursoverano/ meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://www.kinestesia.mx/Cursoverano/ link[rel=canonical] — canonical ausente o vacío
+- `SIN_DATOS_ESTRUCTURADOS` https://www.kinestesia.mx/Cursoverano/ script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+
+precio: NO_COTIZADO
+

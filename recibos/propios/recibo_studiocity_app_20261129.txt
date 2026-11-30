@@ -1,0 +1,49 @@
+SUPERFICIE https://studiocity.app rc=1 (12 defectos medidos)
+DENOMINADOR paginas_medidas=4 paginas_omitidas={} enlaces_accion=4 enlaces_medidos=4 enlaces_directos=0 formularios=0 enlaces_omitidos={} ofertas_medidas=0 ofertas_gratuitas=0 ofertas_no_verificables=0 vitrina_campos=20
+FUGA_EMBUDO defectos=0
+DERIVA_OFERTA defectos=2
+VITRINA_INCOMPLETA defectos=10
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://studiocity.app meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://studiocity.app meta[property=og:image] — og:image ausente o vacío
+  DERIVA_OFERTA:SIN_DATOS_ESTRUCTURADOS https://studiocity.app script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://studiocity.app/ meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://studiocity.app/ meta[property=og:image] — og:image ausente o vacío
+  DERIVA_OFERTA:SIN_DATOS_ESTRUCTURADOS https://studiocity.app/ script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://studiocity.app/directorio meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://studiocity.app/directorio meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://studiocity.app/directorio link[rel=canonical] — canonical ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://studiocity.app/presentacion meta[property=og:title] — og:title ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_OG_IMAGE https://studiocity.app/presentacion meta[property=og:image] — og:image ausente o vacío
+  VITRINA_INCOMPLETA:FALTA_CANONICAL https://studiocity.app/presentacion link[rel=canonical] — canonical ausente o vacío
+## Recibo — web-surface-audit https://studiocity.app
+
+- repro: `uvx --from git+https://github.com/alexisromtz-lab/web-surface-audit@v0.1.3 web-surface-audit https://studiocity.app --profundidad 1`
+- medido_en: 2026-11-30T04:22:43+00:00
+- rc: 1 (12 defectos medidos)
+- paginas: 4 medidas · omitidas {}
+- enlaces de accion: 4 distintos · 4 medidos · 0 directos sin peticion · 0 formularios POST · omitidos {}
+- ofertas: 0 medidas · 0 a precio cero · 0 no verificables en HTML
+- vitrina: 20 campos medidos
+
+| clase | defectos |
+|---|---|
+| FUGA_EMBUDO | 0 |
+| DERIVA_OFERTA | 2 |
+| VITRINA_INCOMPLETA | 10 |
+
+Defectos medidos:
+- `FALTA_OG_TITLE` https://studiocity.app meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://studiocity.app meta[property=og:image] — og:image ausente o vacío
+- `SIN_DATOS_ESTRUCTURADOS` https://studiocity.app script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+- `FALTA_OG_TITLE` https://studiocity.app/ meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://studiocity.app/ meta[property=og:image] — og:image ausente o vacío
+- `SIN_DATOS_ESTRUCTURADOS` https://studiocity.app/ script[application/ld+json] — la página exhibe precios y no declara JSON-LD
+- `FALTA_OG_TITLE` https://studiocity.app/directorio meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://studiocity.app/directorio meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://studiocity.app/directorio link[rel=canonical] — canonical ausente o vacío
+- `FALTA_OG_TITLE` https://studiocity.app/presentacion meta[property=og:title] — og:title ausente o vacío
+- `FALTA_OG_IMAGE` https://studiocity.app/presentacion meta[property=og:image] — og:image ausente o vacío
+- `FALTA_CANONICAL` https://studiocity.app/presentacion link[rel=canonical] — canonical ausente o vacío
+
+precio: NO_COTIZADO
+

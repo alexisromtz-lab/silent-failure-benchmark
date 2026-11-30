@@ -1,0 +1,61 @@
+SUPERFICIE https://beauty-lab.mx/ rc=1 (18 defectos medidos)
+DENOMINADOR paginas_medidas=3 paginas_omitidas={'NO_ENCONTRADO': 2} enlaces_accion=19 enlaces_medidos=17 enlaces_directos=0 formularios=0 enlaces_omitidos={'BLOQUEADO_WAF': 2} ofertas_medidas=2 ofertas_gratuitas=0 ofertas_no_verificables=0 vitrina_campos=15
+FUGA_EMBUDO defectos=15
+DERIVA_OFERTA defectos=2
+VITRINA_INCOMPLETA defectos=1
+  DERIVA_OFERTA:DIVERGENCIA_TEXTO https://beauty-lab.mx/ Offer — JSON-LD 10000 IDR no aparece en el texto (3, 70)
+  DERIVA_OFERTA:DIVERGENCIA_TEXTO https://beauty-lab.mx/ Offer — JSON-LD 10000 IDR no aparece en el texto (3, 70)
+  VITRINA_INCOMPLETA:FALTA_OG_TITLE https://beauty-lab.mx/slot88/ meta[property=og:title] — og:title ausente o vacío
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/order/status] — HTTP 404 -> https://beauty-lab.mx/order/status
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/users/sign_in] — HTTP 404 -> https://beauty-lab.mx/users/sign_in
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/users/sign_up?source=nav-account] — HTTP 404 -> https://beauty-lab.mx/users/sign_up?source=nav-account
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/designer-signup] — HTTP 404 -> https://beauty-lab.mx/designer-signup
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/about] — HTTP 404 -> https://beauty-lab.mx/about
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/social-responsibility] — HTTP 404 -> https://beauty-lab.mx/social-responsibility
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/watitoto/anime] — HTTP 404 -> https://beauty-lab.mx/watitoto/anime
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/watitoto/drinks] — HTTP 404 -> https://beauty-lab.mx/watitoto/drinks
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/watitoto/fantasy] — HTTP 404 -> https://beauty-lab.mx/watitoto/fantasy
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/watitoto/food] — HTTP 404 -> https://beauty-lab.mx/watitoto/food
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/watitoto?sort=popular] — HTTP 404 -> https://beauty-lab.mx/watitoto?sort=popular
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ a[href=/contact] — HTTP 404 -> https://beauty-lab.mx/contact
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ form[action=/checkout/applepay] — HTTP 404 -> https://beauty-lab.mx/checkout/applepay
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ form[action=/add_to_cart] — HTTP 404 -> https://beauty-lab.mx/add_to_cart
+  FUGA_EMBUDO:ENLACE_ROTO https://beauty-lab.mx/ form[action=/browse_preferences/change] — HTTP 404 -> https://beauty-lab.mx/browse_preferences/change
+## Recibo — web-surface-audit https://beauty-lab.mx/
+
+- repro: `uvx --from git+https://github.com/alexisromtz-lab/web-surface-audit@v0.1.3 web-surface-audit https://beauty-lab.mx/ --profundidad 1`
+- medido_en: 2026-11-30T04:40:01+00:00
+- rc: 1 (18 defectos medidos)
+- paginas: 3 medidas · omitidas {'NO_ENCONTRADO': 2}
+- enlaces de accion: 19 distintos · 17 medidos · 0 directos sin peticion · 0 formularios POST · omitidos {'BLOQUEADO_WAF': 2}
+- ofertas: 2 medidas · 0 a precio cero · 0 no verificables en HTML
+- vitrina: 15 campos medidos
+
+| clase | defectos |
+|---|---|
+| FUGA_EMBUDO | 15 |
+| DERIVA_OFERTA | 2 |
+| VITRINA_INCOMPLETA | 1 |
+
+Defectos medidos:
+- `DIVERGENCIA_TEXTO` https://beauty-lab.mx/ Offer — JSON-LD 10000 IDR no aparece en el texto (3, 70)
+- `DIVERGENCIA_TEXTO` https://beauty-lab.mx/ Offer — JSON-LD 10000 IDR no aparece en el texto (3, 70)
+- `FALTA_OG_TITLE` https://beauty-lab.mx/slot88/ meta[property=og:title] — og:title ausente o vacío
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/order/status] — HTTP 404 -> https://beauty-lab.mx/order/status
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/users/sign_in] — HTTP 404 -> https://beauty-lab.mx/users/sign_in
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/users/sign_up?source=nav-account] — HTTP 404 -> https://beauty-lab.mx/users/sign_up?source=nav-account
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/designer-signup] — HTTP 404 -> https://beauty-lab.mx/designer-signup
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/about] — HTTP 404 -> https://beauty-lab.mx/about
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/social-responsibility] — HTTP 404 -> https://beauty-lab.mx/social-responsibility
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/watitoto/anime] — HTTP 404 -> https://beauty-lab.mx/watitoto/anime
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/watitoto/drinks] — HTTP 404 -> https://beauty-lab.mx/watitoto/drinks
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/watitoto/fantasy] — HTTP 404 -> https://beauty-lab.mx/watitoto/fantasy
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/watitoto/food] — HTTP 404 -> https://beauty-lab.mx/watitoto/food
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/watitoto?sort=popular] — HTTP 404 -> https://beauty-lab.mx/watitoto?sort=popular
+- `ENLACE_ROTO` https://beauty-lab.mx/ a[href=/contact] — HTTP 404 -> https://beauty-lab.mx/contact
+- `ENLACE_ROTO` https://beauty-lab.mx/ form[action=/checkout/applepay] — HTTP 404 -> https://beauty-lab.mx/checkout/applepay
+- `ENLACE_ROTO` https://beauty-lab.mx/ form[action=/add_to_cart] — HTTP 404 -> https://beauty-lab.mx/add_to_cart
+- `ENLACE_ROTO` https://beauty-lab.mx/ form[action=/browse_preferences/change] — HTTP 404 -> https://beauty-lab.mx/browse_preferences/change
+
+precio: NO_COTIZADO
+
