@@ -5,27 +5,47 @@
     "https://www.dentalia.com/": {
       "veredicto": "MEDIDO",
       "causa": "de 32 publicados, 10 son falso rojo (tel: reales que disparan el placeholder ':8000' de PLACEHOLDERS) y 11 son a[href=#] que no se pueden verificar sin JS; quedan 11 reales (5 deriva + 6 vitrina)",
-      "hallazgos_adjudicados": {"FUGA_EMBUDO": 0, "DERIVA_OFERTA": 5, "VITRINA_INCOMPLETA": 6}
+      "hallazgos_adjudicados": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 5,
+        "VITRINA_INCOMPLETA": 6
+      }
     },
     "https://www.ortolaser.com/": {
-      "veredicto": "MEDIDO",
-      "causa": "4 defectos de vitrina reales; el embudo queda NO_MEDIDO porque el sitio no publica un solo enlace de accion (0 de 0)",
-      "hallazgos_adjudicados": {"FUGA_EMBUDO": 0, "DERIVA_OFERTA": 0, "VITRINA_INCOMPLETA": 4}
+      "veredicto": "NO_MEDIDO",
+      "causa": "sujeto no distinguible del WAF: el cuerpo entregado es la pagina BitNinja Honeypot (159 B, cero <a>, cero <form>, sin description/og/canonical), perfil que coincide campo por campo con lo medido; los 4 defectos son del WAF, no del sitio (comprobado 2026-12-02)",
+      "hallazgos_adjudicados": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 0
+      }
     },
     "https://dentallive.com.mx": {
       "veredicto": "MEDIDO",
       "causa": "3 defectos de vitrina reales; 1 pagina omitida por BLOQUEADO_WAF, asi que el denominador es 1 de 2",
-      "hallazgos_adjudicados": {"FUGA_EMBUDO": 0, "DERIVA_OFERTA": 0, "VITRINA_INCOMPLETA": 3}
+      "hallazgos_adjudicados": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 3
+      }
     },
     "https://rochachavezgroup.com/": {
       "veredicto": "MEDIDO",
       "causa": "17 defectos de vitrina reales (5 description + 5 og:image + 5 og:title + 2 parametros); los 21 de FUGA_EMBUDO son a[href=#] sin destino en HTML y quedan NO_MEDIDO sin JS",
-      "hallazgos_adjudicados": {"FUGA_EMBUDO": 0, "DERIVA_OFERTA": 0, "VITRINA_INCOMPLETA": 17}
+      "hallazgos_adjudicados": {
+        "FUGA_EMBUDO": 0,
+        "DERIVA_OFERTA": 0,
+        "VITRINA_INCOMPLETA": 17
+      }
     },
     "https://miconsultoriodental.com": {
       "veredicto": "MEDIDO",
       "causa": "19 reales (16 vitrina + 1 deriva + 2 anclas #registro/#suscripcion); las 2 anclas son MEDIDO_POR_INSTRUMENTO y no confirmadas: el sujeto cierra la conexion a todo cliente que no sea navegador y el falsificador independiente no llega. 4 a[href=#] y javascript:void(0) quedan NO_MEDIDO",
-      "hallazgos_adjudicados": {"FUGA_EMBUDO": 2, "DERIVA_OFERTA": 1, "VITRINA_INCOMPLETA": 16}
+      "hallazgos_adjudicados": {
+        "FUGA_EMBUDO": 2,
+        "DERIVA_OFERTA": 1,
+        "VITRINA_INCOMPLETA": 16
+      }
     },
     "https://barzzeloneta.com/": {
       "veredicto": "NO_MEDIDO",

@@ -812,12 +812,12 @@
       "rc": 1,
       "recibo": "recibos/negocios/recibo_ortolaser.mx_20261129.txt",
       "adjudicacion": {
-        "veredicto": "MEDIDO",
-        "causa": "4 defectos de vitrina reales; el embudo queda NO_MEDIDO porque el sitio no publica un solo enlace de accion (0 de 0)",
+        "veredicto": "NO_MEDIDO",
+        "causa": "sujeto no distinguible del WAF: el cuerpo entregado es la pagina BitNinja Honeypot (159 B, cero <a>, cero <form>, sin description/og/canonical), perfil que coincide campo por campo con lo medido; los 4 defectos son del WAF, no del sitio (comprobado 2026-12-02)",
         "hallazgos_adjudicados": {
           "FUGA_EMBUDO": 0,
           "DERIVA_OFERTA": 0,
-          "VITRINA_INCOMPLETA": 4
+          "VITRINA_INCOMPLETA": 0
         }
       }
     },

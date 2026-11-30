@@ -1,0 +1,26 @@
+# Verificación de sujeto — ortolaser, 2-Dic-2026
+# Motivo: el recibo recibo_ortolaser.mx_20261129.txt publica 4 defectos de vitrina.
+# Se comprueba si el cuerpo leído era el sitio o la página del cortafuegos.
+
+$ curl -sS https://www.ortolaser.com/ | wc -c
+159
+
+$ curl -sS https://www.ortolaser.com/
+<!-- Your content should go here... -->
+<html>
+<head>
+<title>BitNinja Honeypot</title>
+</head>
+<body>This is a honeypot file. Please leave it.
+</body>
+</html>
+
+$ curl -sS -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36" https://www.ortolaser.com/ | grep -oiE "<title>[^<]*</title>"
+<title>BitNinja Honeypot</title>
+
+# Conteos sobre el cuerpo entregado (159 B): description=0 og:title=0 og:image=0
+# canonical=0 <a>=0 <form>=0
+# El recibo del 29-Nov registra: VITRINA_INCOMPLETA=4 (description, og:title, og:image,
+# canonical ausentes), enlaces_accion=0, formularios=0, paginas_medidas=1.
+# Coincidencia campo por campo => el sujeto medido fue la página del WAF.
+# Veredicto: NO_MEDIDO. Los 4 defectos no se imputan al sitio.

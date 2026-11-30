@@ -193,6 +193,23 @@ def test_adjudicacion_sin_causa_no_entra_al_dataset():
         assert adjudicados <= publicados, fila["sujeto"]
 
 
+def test_un_veredicto_no_medido_no_conserva_defectos():
+    fila = {
+        "sujeto": "https://ejemplo.mx/",
+        "hallazgos": {"VITRINA_INCOMPLETA": 4},
+        "adjudicacion": {
+            "veredicto": "NO_MEDIDO",
+            "causa": "el cuerpo entregado es la pagina del WAF",
+            "hallazgos_adjudicados": {"VITRINA_INCOMPLETA": 4},
+        },
+    }
+    codigos = [h.codigo for h in dataset._validar_adjudicados("ejemplo", fila)]
+    assert codigos == ["ADJUDICACION_CONTRADICTORIA"], codigos
+
+    fila["adjudicacion"]["hallazgos_adjudicados"] = {"VITRINA_INCOMPLETA": 0}
+    assert dataset._validar_adjudicados("ejemplo", fila) == []
+
+
 def _agregados(doc):
     filas = doc["filas"]
     web = [f for f in filas if f["instrumento"] == "web-surface-audit"]
@@ -224,8 +241,8 @@ def test_cifras_del_readme_coinciden_con_el_dataset():
     assert a["filas"] == 40, a
     assert a["web_filas"] == 24
     assert a["adj_filas"] == 14
-    assert (a["adj_publicados"], a["adj_conservados"]) == (122, 54), a
-    assert a["adj_tasa"] == 44.3
+    assert (a["adj_publicados"], a["adj_conservados"]) == (122, 50), a
+    assert a["adj_tasa"] == 41.0
     assert (a["fuentes"], a["medidos"], a["omitidos"], a["fallas"]) == (4922, 376, 4540, 6), a
     assert round(100.0 * a["omitidos"] / a["fuentes"], 1) == 92.2
 

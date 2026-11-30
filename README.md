@@ -17,23 +17,23 @@ AUTO-FALSACION: 16/16 casos disparan su codigo (RC 0)
 ## The headline number
 
 **169 defects were published across 24 websites. On the 14 subjects that were adjudicated,
-122 had been published and 54 survived. 44.3 %.**
+122 had been published and 50 survived. 41.0 %.**
 
-The other 68 were not "less severe findings". They were:
+The other 72 were not "less severe findings". They were:
 
 | what happened | count | why it is not a defect |
 |---|---:|---|
 | false red on live phone numbers | 10 | the placeholder rule matches `:8000` inside `tel:8000033682` |
 | unverifiable without JavaScript | 36 | `a[href="#"]` and `javascript:void(0)` — a handler may exist |
-| the subject was not the declared subject | 22 | a suspended-hosting page and a gambling SEO farm |
+| the subject was not the declared subject | 26 | a suspended-hosting page, a gambling SEO farm, and a WAF honeypot served instead of the site |
 
-An instrument that reports 169 and a human who reports 54 are not in disagreement about
+An instrument that reports 169 and a human who reports 50 are not in disagreement about
 severity. They measure different objects. This repository keeps both columns and names the
 difference.
 
-Two limits on that 44.3 %, stated because they cost us the number. Of the 54 kept, **2 rest on
+Two limits on that 41.0 %, stated because they cost us the number. Of the 50 kept, **2 rest on
 the instrument alone** (`ANCLA_SIN_DESTINO` on a host that answers `403` to every non-browser
-client), so the strictly confirmed count is **52 of 122 = 42.6 %**. And the rate is over the 14
+client), so the strictly confirmed count is **48 of 122 = 39.3 %**. And the rate is over the 14
 adjudicated rows, not the 24 subjects: the other ten carry defects no human has read yet.
 
 ## Four laws, three measured here and one declared `NO_MEDIDO`

@@ -5,6 +5,6 @@ su propio universo. Un dataset que se permite el morfismo  ⊥ -> 0_sano  no sir
 para citar, y este es un objeto que se cita.
 """
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = ["__version__"]

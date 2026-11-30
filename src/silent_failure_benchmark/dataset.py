@@ -220,6 +220,14 @@ def _validar_adjudicados(nombre, fila):
                     % (sum(adjudicados.values()), sum(v for v in publicados.values() if _entero(v))),
                 )
             ]
+    if adjudicacion.get("veredicto") == "NO_MEDIDO" and sum(adjudicados.values()):
+        return [
+            Hallazgo(
+                "ADJUDICACION_CONTRADICTORIA",
+                nombre,
+                "veredicto NO_MEDIDO conserva %d defectos adjudicados" % sum(adjudicados.values()),
+            )
+        ]
     return []
 
 
